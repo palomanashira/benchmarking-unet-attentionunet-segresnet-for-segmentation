@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pt
+*.tar
+*.nii.gz
+runs/
+.ipynb_checkpoints/
+results/
